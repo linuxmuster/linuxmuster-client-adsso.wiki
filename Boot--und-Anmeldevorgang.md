@@ -1,6 +1,6 @@
 # Abläufe beim Systemstart & Login
 
-## Allgenmeines
+## Allgemeines
 
 - Zentrale Konfigurationsdatei ist die Datei `/etc/linuxmuster-client-adsso.conf`.
 - Weitere Konfigurationsdateien sowie Skripte finden sich im Verzeichnis `/etc/linuxmuster-client`
