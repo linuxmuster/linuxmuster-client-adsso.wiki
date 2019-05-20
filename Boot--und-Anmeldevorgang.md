@@ -28,5 +28,7 @@
 - Ist auf dem Server ein Skript unter `/var/lib/samba/sysvol/scripts/linux/login.script` abgelegt, wird das nach den lokalen Loginskripten eingelesen.
 - Bei der ersten Domänenanmeldung eines Users wird dessen Passworthash lokal gespeichert, sodass er sich danach auch offline bzw. ohne Verbindung zum lmn7-Server lokal anmelden kann. In dem Fall befindet sich sein Homeverzeichnis unter `/home/cache/<username>`.
 
+
 ![](https://github.com/linuxmuster/linuxmuster-client-adsso/raw/master/doc/boot_login.png)
 
+### Profil
