@@ -1,0 +1,14 @@
+- Anpassungsmöglichkeiten in der Konfigurationsdatei `/etc/linuxmuster-client-adsso.conf`:
+  - Abschnitt `[client]`
+    - `share_folder` : Relativer Pfad zu dem Verzeichnis, in dem die Links zu den Tauschverzeichnissen angelegt werden.
+    - `school_share` : Name des Links zum Schultauschverzeichnis.
+    - `teachers_share` : Name des Links zum Lehrkräftetauschverzeichnis.
+    - `student_homes` : Name des Links zu den Schüler*innenhomes.
+    - `force_localhome = yes|no` : Default "yes", "no" verwendet das Serverhome (s.o. unter `/srv/samba/schools/default-school`), wenn Verbindung zum Server besteht. 
+  - Abschnitt `[proxy]`
+    - `proxy_url` : Leer lassen, wenn kein Proxy verwendet werden soll.
+    - `proxy_profile` : Pfad zum Skript, das die Proxy-Environment-Variablen setzt.
+    - `proxy_template` : Pfad zur Vorlage, aus der das Proxy-Profil-Skript erstellt wird.
+  - Abschnitt `[swap]`
+    - `swapfile` : Pfad zur Swapdatei (ggf. anpassen, muss in _/etc/fstab_ eingetragen sein)
+    - `swapsize` : Größe der Swapdatei in GB.
