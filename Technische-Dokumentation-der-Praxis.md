@@ -1,0 +1,26 @@
+**Praxis**:
+- Zentrale Konfigurationsdatei ist die Datei `/etc/linuxmuster-client-adsso.conf`.
+- Weitere Konfigurationsdateien sowie Skripte finden sich im Verzeichnis `/etc/linuxmuster-client`
+- Der Onboot-Systemd-Service ruft das Skript `/etc/linuxmuster-client/scripts/onboot.sh` auf, das etwaige weitere Skripte einliest, die unter `/etc/linuxmuster-client/onboot.d` abgelegt sind (z.B. Linbo-Postsync-Skripte).
+- Besteht beim Bootvorgang Verbindung zum lmn7-Server, wird über `/etc/profile.d/linuxmuster-proxy.sh` die entsprechende Umgebungsvariable für den Proxy gesetzt. Umgekehrt wird bei Offline-Boot bzw. ohne Verbindung zum Server kein Proxy gesetzt.
+- Falls bei Serververbindung ein abweichender oder kein Proxy benutzt werden soll, kann das in `/etc/linuxmuster-client-adsso.conf` über die Variable `proxy_url` angepasst werden.
+- Nach der Anmeldung an der Domäne findet der User die gesamte Schulfreigabe samt Home unter `/srv/samba/schools/default-school` eingehängt.
+- Die Sysvol-Freigabe des Servers ist unter `/var/lib/samba/sysvol` eingehängt.
+- Beim Anmeldevorgang wird das Skript `/usr/share/linuxmuster-client-adsso/bin/login.sh` aufgerufen, das wiederum die Skripte unter `/var/lib/linuxmuster-client-adsso/login.d` einliest.
+- Eigene Skripte können dort zusätzlich oder anstatt der vom Paket installierten abgelegt werden.
+- Ist auf dem Server ein Skript unter `/var/lib/samba/sysvol/scripts/linux/login.script` abgelegt, wird das nach den lokalen Loginskripten eingelesen.
+- Bei der ersten Domänenanmeldung eines Users wird dessen Passworthash lokal gespeichert, sodass er sich danach auch offline bzw. ohne Verbindung zum lmn7-Server lokal anmelden kann. In dem Fall befindet sich sein Homeverzeichnis unter `/home/<username>`.
+- Anpassungsmöglichkeiten in der Konfigurationsdatei `/etc/linuxmuster-client-adsso.conf`:
+  - Abschnitt `[client]`
+    - `share_folder` : Relativer Pfad zu dem Verzeichnis, in dem die Links zu den Tauschverzeichnissen angelegt werden.
+    - `school_share` : Name des Links zum Schultauschverzeichnis.
+    - `teachers_share` : Name des Links zum Lehrkräftetauschverzeichnis.
+    - `student_homes` : Name des Links zu den Schüler*innenhomes.
+    - `force_localhome = yes|no` : Default "yes", "no" verwendet das Serverhome (s.o. unter `/srv/samba/schools/default-school`), wenn Verbindung zum Server besteht.
+  - Abschnitt `[proxy]`
+    - `proxy_url` : Leer lassen, wenn kein Proxy verwendet werden soll.
+    - `proxy_profile` : Pfad zum Skript, das die Proxy-Environment-Variablen setzt.
+    - `proxy_template` : Pfad zur Vorlage, aus der das Proxy-Profil-Skript erstellt wird.
+  - Abschnitt `[swap]`
+    - `swapfile` : Pfad zur Swapdatei (ggf. anpassen, muss in _/etc/fstab_ eingetragen sein)
+    - `swapsize` : Größe der Swapdatei in GB.
