@@ -46,6 +46,18 @@ Hier werden alle Einstellungen, die ein Benutzer zwingend individuell in seinem 
 
 In diesem Skript werden alle Einstellungen, die ein Benutzer auf dem Server hinterlegen _darf_ ins lokale Home verlinkt, wenn sie zuvor "von Hand" auf dem Server im Einstellungverzeichnis hinterlegt wurden.  Die Konfiguration für dieses Skript wird aus der Datei `/etc/linuxmuster-client/allowed_userprofile.conf` gelesen.
 
+**Konfigurationsdatei `allowed_userprofile.conf`:**
+```
+# The format is:
+# local-file-oder-dir:remote-file-or-dir
+#
+# .config/joplin-desktop:joplin-desktop
+# in this case, the user can move the settings to 
+# Home_auf_Server/Einstellungen/joplin-desktop
+# and this will be linked back to .config/joplin-desktop
+.config/evolution:evolution
+```
+
 ### `06_links.sh`
 
 Dieses Skript eröffnet die Möglichkeit, nach den Vorgaben in der Konfigurationsdatei `/etc/linuxmuster-client/links.conf` beliebige Links zu erstellen:
