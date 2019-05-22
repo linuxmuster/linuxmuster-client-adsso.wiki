@@ -18,7 +18,7 @@ Das System muss sich innerhalb einer linuxmuster-net 7.x Umgebung befinden, dort
 - Installation kann per Linbo-Image auf andere Clients ausgerollt werden.
 
 
-## Download eines cloop-Images zum direkten ausrollen an Clinets
+## Download eines vorbereiteten cloop-Images zum direkten ausrollen an Clients
 
 - [Linbo-Testimage mit Ubuntu 18.04.1 Version 20181121 (4.4GB Betriebssystem)](http://fleischsalat.linuxmuster.org/ova/ubuntu18041_20181121.cloop.tar.gz), 1.8GB, MD5: c32dcc92d25f6edfe2445af04f500450
 - Inbetriebnahme:
