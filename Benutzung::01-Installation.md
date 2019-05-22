@@ -20,7 +20,7 @@ Das System muss sich innerhalb einer linuxmuster-net 7.x Umgebung befinden, dort
 
 ## Download eines vorbereiteten cloop-Images zum direkten ausrollen an Clients
 
-- [Linbo-Testimage mit Ubuntu 18.04.1 Version 20181121 (4.4GB Betriebssystem)](http://fleischsalat.linuxmuster.org/ova/ubuntu18041_20181121.cloop.tar.gz), 1.8GB, MD5: c32dcc92d25f6edfe2445af04f500450
+- [Basis Cloop mit Ubuntu 18.04.1](http://download.linuxmuster.net/client-cloops/v7/ubuntu1804basisClient.tbz), 2.9GB, MD5: 15b2c4ac88b45ac37b35ba445b27e029
 - Inbetriebnahme:
   - Auspacken ins Linbo-Verzeichnis:  
   `# tar xf ubuntu18041_20181121.cloop.tar.gz -C /srv/linbo`
