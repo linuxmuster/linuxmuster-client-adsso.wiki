@@ -30,3 +30,11 @@ List die in `00_userinfo.sh` erzeugte Datei `/tmp/$USER` ein (wenn sie exisiert)
 - PROJECTSHARES="$SHAREDIR/projects"
 - SCHOOLSHARE="$SHAREDIR/school"
 
+### `02_sharelinks.sh`
+
+Erstellt die Links auf die Shares nach den Vorgaben in der Konfigurationsdatei `/etc/linuxmuster-client-adsso.conf`
+
+### `03_settings_folder.sh`
+
+Erstellt den Ordner für die servergespeicherten Einstellungen auf dem Serverhome des Benutzers nach der Vorgabe in der Konfigurationsdatei `/etc/linuxmuster-client-adsso.conf` (Variable `$server_settings`) .
+
