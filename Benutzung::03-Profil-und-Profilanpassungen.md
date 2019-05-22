@@ -11,7 +11,7 @@ Das prinzipielle Vorgehen hat sich gegenüber dem bisherigen (LMN 6.2) Linux-Cli
 
 **Proxy-Auth und die Folgen**
 
-Wenn im LMN7 Netzt die Authentifikation am Proxy als zwingend eingestellt ist und das SSO entsprechend konfiguriert ist, hat das zur Folge, dass der lokale Benutzer "linuxmadmin" nicht mehr ins Internet kann. Eine mögliche Lösung dieses Problems, ist es, die IP des Rechners, an dem geimagt werden soll in die "NoProxy" Liste der Firewall aufzunehmen. Bei Anmeldung des $template_users werden die Proxy Umgemungsvariablen gelöscht, so dass der $template_user auf dem Imaging Rechner Internetzugriff hat.
+Wenn im LMN7 Netzt die Authentifikation am Proxy als zwingend eingestellt ist und das SSO entsprechend konfiguriert ist, hat das zur Folge, dass der lokale Benutzer "linuxmadmin" (bzw. $template_user) nicht mehr ins Internet kann. Eine mögliche Lösung dieses Problems, ist es, die IP des Rechners, an dem geimagt werden soll in die "NoProxy" Liste der Firewall aufzunehmen. Bei Anmeldung des $template_users werden die Proxy Umgebungsvariablen gelöscht, so dass der $template_user auf dem Imaging Rechner ohne Proxy-Auth Internetzugriff hat.
 
 ## Grundprofil erstellen:
 
