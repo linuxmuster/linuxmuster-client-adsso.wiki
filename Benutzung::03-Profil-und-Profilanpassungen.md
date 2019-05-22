@@ -23,7 +23,7 @@ Um das vom Vorlagenbenutzer kopierte Profil weiter anzupassen, werden die Skript
 
 - Alle zu berücksichtigenden Skripte müssen die Dateiendung .sh haben
 - Die Ausführung der Skripte kann in jedem Skript mit return unterbrochen werden, wenn eine Bedingung gegeben ist, unter der die folgenden Skripte nicht mehr ausgeführt werden sollen. So wird beispielsweise in 00_userinfo.sh die weitere Ausführug aller Skripte abgebrochen, wenn sich der $template_user anmeldet.
-- Es können eigene Skripte hinterlegt werden, durch den Login-Flow sind einige Umgebungsvariablen initialisiert: https://github.com/linuxmuster/linuxmuster-client-adsso/wiki/Hintergrund::04-Profilanpassungen-und-Einstellungen-im-Serverhome#01_environmentsh 
+- Es können eigene Skripte hinterlegt werden, durch den Login-Flow sind einige [[Umgebungsvariablen initialisiert |Hintergrund::04-Profilanpassungen-und-Einstellungen-im-Serverhome#01_environmentsh]]
 
 
 ![](https://github.com/linuxmuster/linuxmuster-client-adsso/raw/master/doc/profil.png)
