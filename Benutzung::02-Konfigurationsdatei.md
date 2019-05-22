@@ -1,10 +1,14 @@
 - Anpassungsmöglichkeiten in der Konfigurationsdatei `/etc/linuxmuster-client-adsso.conf`:
   - Abschnitt `[client]`
+    - `template_user` : Benutzername des Vortlagen benutzers, default "linuxadmin"
+    - `template_directory` : Vorlagenverzeichnis für pam_mkhomedir, default "/home/linuxadmin"
+    
     - `share_folder` : Relativer Pfad zu dem Verzeichnis, in dem die Links zu den Tauschverzeichnissen angelegt werden.
     - `school_share` : Name des Links zum Schultauschverzeichnis.
     - `teachers_share` : Name des Links zum Lehrkräftetauschverzeichnis.
     - `student_homes` : Name des Links zu den Schüler*innenhomes.
     - `force_localhome = yes|no` : Default "yes", "no" verwendet das Serverhome (s.o. unter `/srv/samba/schools/default-school`), wenn Verbindung zum Server besteht. 
+    - `server_settings` = Ordner auf den Serverhome der Benutzer, in dem die servergespeicherten Einstellungen liegen, default "Einstellungen".
   - Abschnitt `[proxy]`
     - `proxy_url` : Leer lassen, wenn kein Proxy verwendet werden soll.
     - `proxy_profile` : Pfad zum Skript, das die Proxy-Environment-Variablen setzt.
