@@ -1,4 +1,4 @@
-# Profil
+# Hintergrund: Profil
 
 Um das vom Vorlagenbenutzer kopierte Profil weiter anzupassen, werden wie in [[Boot und Anmeldevorgang|Hintergrund::03 Boot und Anmeldevorgang]] beschrieben, die Skripte im Verzeichnis `/etc/linuxmuster-client/login.d` in lexikalischer Reihenfolge gesourced und abgearbeitet. 
 
