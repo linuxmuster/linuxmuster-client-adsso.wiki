@@ -9,3 +9,24 @@ Um das vom Vorlagenbenutzer kopierte Profil weiter anzupassen, werden wie in [[B
 
 ### `00_userinfo.sh`
 
+Bei bestehender Verbindung zum AD wird eine Datei `/tmp/$USER` erzeugt, in der alle im AD vorhandenen Informationen eines Benutzers enthalten sind.
+
+### `01_environment.sh`
+
+List die in `00_userinfo.sh` erzeugte Datei `/tmp/$USER` ein (wenn sie exisiert) und initialisiert Umgebungsvariablen, auf die die folgenden Skripte zugreifen können:
+
+- UNIXHOME  
+- SCHOOL
+- STUDENTGROUPS
+- PROJECTGROUPS
+- SHAREFOLDER="$HOME/$share_folder"
+- PGROUP
+- SROLE
+- SCHOOLDIR="/srv/samba/schools/$SCHOOL"
+- STUDENTHOMES="$SCHOOLDIR/students"
+- SHAREDIR="$SCHOOLDIR/share"
+- CLASSSHARES="$SHAREDIR/classes"
+- TEACHERSHARE="$SHAREDIR/teachers"
+- PROJECTSHARES="$SHAREDIR/projects"
+- SCHOOLSHARE="$SHAREDIR/school"
+
