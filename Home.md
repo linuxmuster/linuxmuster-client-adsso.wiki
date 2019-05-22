@@ -3,7 +3,8 @@
 ## Benutzung
 
 - [[Installation|Benutzung::01 Installation]]
-
+- [[Benutzung::02 Konfigurationsdatei]]
+- [[Benutzung::03 Profil und Profilanpassungen]]
 
 ## Hintergrundinfos
 
