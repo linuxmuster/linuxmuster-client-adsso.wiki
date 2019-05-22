@@ -20,7 +20,7 @@
 
 ### Profilvorlage
 
-- Die Profilvorlage wird beim Anmelden durch das PAM-Modul `mk_homedir` aus dem Homeverzeichnis des Vorlagenbenutzers erzeugt. In der Option `skel=` des `mk_homedir`-Moduls wird beim Systenmstart durch den Onboot-Systemd-Service der Wert der Konfigurationsvariablen `$template_directory` entsprechend in `/etc/pam.d/common-session` hinterlegt. 
+Die Profilvorlage wird beim Anmelden durch das PAM-Modul `mk_homedir` aus dem Homeverzeichnis des Vorlagenbenutzers erzeugt. In der Option `skel=` des `mk_homedir`-Moduls wird beim Systenmstart durch den Onboot-Systemd-Service der Wert der Konfigurationsvariablen `$template_directory` entsprechend in `/etc/pam.d/common-session` hinterlegt. 
 
 ### Loginskripte prinzipiell
 
