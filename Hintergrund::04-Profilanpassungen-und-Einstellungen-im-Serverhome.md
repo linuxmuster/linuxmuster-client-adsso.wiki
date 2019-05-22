@@ -11,6 +11,8 @@ Um das vom Vorlagenbenutzer kopierte Profil weiter anzupassen, werden wie in [[B
 
 Bei bestehender Verbindung zum AD wird eine Datei `/tmp/$USER` erzeugt, in der alle im AD vorhandenen Informationen eines Benutzers enthalten sind.
 
+Wenn sich der Profilbenutzer anmeldet, passieren zwei Dinge: Die Proxy Variablen werden gelöscht und die Abarbeitung aller weiteren Skripte findet nicht statt.
+
 ### `01_environment.sh`
 
 List die in `00_userinfo.sh` erzeugte Datei `/tmp/$USER` ein (wenn sie exisiert) und initialisiert Umgebungsvariablen, auf die die folgenden Skripte zugreifen können:
