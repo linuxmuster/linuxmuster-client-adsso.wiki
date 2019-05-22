@@ -95,3 +95,6 @@ HOMEDIR/myfile:/SERVERHOME/file-USERNAME:createfile
 
 Löscht die Datei `/tmp/$USER` mit der Userinfo wieder.
 
+## Profil-Flow
+
+![](https://github.com/linuxmuster/linuxmuster-client-adsso/raw/master/doc/profil.png)
