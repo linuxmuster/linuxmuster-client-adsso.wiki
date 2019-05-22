@@ -42,6 +42,17 @@ Erstellt den Ordner für die servergespeicherten Einstellungen auf dem Serverhom
 
 Hier werden alle Einstellungen, die ein Benutzer zwingend individuell in seinem Serverhome speichern soll entprechend verschoben und/oder verkinkt. Die Konfiguration für dieses Skript wird aus der Datei `/etc/linuxmuster-client/userprofile.conf` gelesen.
 
+**Konfigurationsdatei `userprofile.conf`:**
+```
+# The format is:
+# local-file-oder-dir:remote-file-or-dir
+# .thunderbird:thunderbird
+# will link 
+# Home_auf_Server/Einstellungen/thunderbird to .thunderbird
+.thunderbird:thunderbird
+.mozilla/firefox/f01db3m6.default:firefox
+```
+
 ### `05_allowed_settings.sh`
 
 In diesem Skript werden alle Einstellungen, die ein Benutzer auf dem Server hinterlegen _darf_ ins lokale Home verlinkt, wenn sie zuvor "von Hand" auf dem Server im Einstellungverzeichnis hinterlegt wurden.  Die Konfiguration für dieses Skript wird aus der Datei `/etc/linuxmuster-client/allowed_userprofile.conf` gelesen.
