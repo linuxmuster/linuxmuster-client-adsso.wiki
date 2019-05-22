@@ -63,7 +63,7 @@ Dieses Skript eröffnet die Möglichkeit, nach den Vorgaben in der Konfiguration
 
 HOMEDIR/Downloads:SERVERHOME/Downloads:createdir
 HOMEDIR/tmp:/tmp
-#HOMEDIR/myfile:/SERVERHOME/file-USERNAME:createfile
+HOMEDIR/myfile:/SERVERHOME/file-USERNAME:createfile
 ```
 
 
