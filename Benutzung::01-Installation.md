@@ -23,13 +23,13 @@ Das System muss sich innerhalb einer linuxmuster-net 7.x Umgebung befinden, dort
 - [Basis Cloop mit Ubuntu 18.04.1](https://download.linuxmuster.net/client-cloops/v7/ubuntu1804basisClient.tbz), 2.9GB, MD5: 15b2c4ac88b45ac37b35ba445b27e029
 - Inbetriebnahme:
   - Auspacken ins Linbo-Verzeichnis:  
-  `# tar xf ubuntu18041_20181121.cloop.tar.gz -C /srv/linbo`
-  - Eintragen in die start.conf-Datei der entsprechenden Gruppe.
+  `# tar xjf ubuntu1804basisClient.tbz -C /srv/linbo`
+  - Eintragen in die start.conf-Datei der entsprechenden Gruppe (Vorgabe: "linux")
   - Linbo-Bittorrent-Dienst neu starten:  
   `# systemctl restart linbo-bittorrent.service`
   - Nach dem Sync als `root` ausführen:  
   `# linuxmuster-distupgrade`  
   `# linuxmuster-client-adsso-setup`
   - Reboot.
-  - Angelegter User heißt `linuxmuster`, Passwort `Muster!`.
-  - Root-Passwort `Muster!`
+  - Angelegter User heißt `linuxadmin`, Passwort `Muster!`.
+  - Root via sudo von linuxadmin aus.
