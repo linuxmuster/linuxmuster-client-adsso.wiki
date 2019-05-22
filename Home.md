@@ -9,8 +9,8 @@
 ## Hintergrundinfos
 
 - [[Überblick|Hintergrund::01 Überblick]]
-- [[Hintergrund::02 Installation]]
-- [[Hintergrund::03 Boot und Anmeldevorgang]]
-- [[Hintergrund::04 Profilanpassungen und Einstellungen im Serverhome]]
+- [[Installation|Hintergrund::02 Installation]]
+- [[Booten und Anmelden|Hintergrund::03 Boot und Anmeldevorgang]]
+- [[Profilanpassungen|Hintergrund::04 Profilanpassungen und Einstellungen im Serverhome]]
 
 
