@@ -31,4 +31,4 @@
 
 ![](https://github.com/linuxmuster/linuxmuster-client-adsso/raw/master/doc/boot_login.png)
 
-Weiter bei https://github.com/linuxmuster/linuxmuster-client-adsso/wiki/Profilanpassungen-und-Servereinstellungen
+Weiter bei [[Profilanpassungen und Einstellungen im Serverhome|Hintergrund::04 Profilanpassungen und Einstellungen im Serverhome]]
