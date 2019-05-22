@@ -2,6 +2,6 @@
 
 ## Hintergrundinfos
 
-- * [[Überblick|Hintergrund::01 Überblick]]
+- [[Überblick|Hintergrund::01 Überblick]]
 
 
