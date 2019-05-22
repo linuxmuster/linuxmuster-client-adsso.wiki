@@ -89,4 +89,7 @@ HOMEDIR/tmp:/tmp
 HOMEDIR/myfile:/SERVERHOME/file-USERNAME:createfile
 ```
 
+### `99_cleanup.sh`
+
+Löscht die Datei `/tmp/$USER` mit der Userinfo wieder.
 
