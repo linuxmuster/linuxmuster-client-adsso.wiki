@@ -38,3 +38,32 @@ Erstellt die Links auf die Shares nach den Vorgaben in der Konfigurationsdatei `
 
 Erstellt den Ordner für die servergespeicherten Einstellungen auf dem Serverhome des Benutzers nach der Vorgabe in der Konfigurationsdatei `/etc/linuxmuster-client-adsso.conf` (Variable `$server_settings`) .
 
+### `04_mandatory_settings.sh`
+
+Hier werden alle Einstellungen, die ein Benutzer zwingend individuell in seinem Serverhome speichern soll entprechend verschoben und/oder verkinkt. Die Konfiguration für dieses Skript wird aus der Datei `/etc/linuxmuster-client/userprofile.conf` gelesen.
+
+### `05_allowed_settings.sh`
+
+In diesem Skript werden alle Einstellungen, die ein Benutzer auf dem Server hinterlegen _darf_ ins lokale Home verlinkt, wenn sie zuvor "von Hand" auf dem Server im Einstellungverzeichnis hinterlegt wurden.  Die Konfiguration für dieses Skript wird aus der Datei `/etc/linuxmuster-client/allowed_userprofile.conf` gelesen.
+
+### `06_links.sh`
+
+Dieses Skript eröffnet die Möglichkeit, nach den Vorgaben in der Konfigurationsdatei `/etc/linuxmuster-client/links.conf` beliebige Links zu erstellen:
+
+**Konfigurationsdatei `links.conf`:**
+```
+#
+# "HOMEDIR" wird durch das lokale Heimatverzeichnis ersetzt
+# "SERVERHOME" wird durch unixHomeDirectory aus dem AD ersetzt
+# "USERNAME" wird durch $USER ersetzt
+#
+# Durch einen weiteren Doppelpunkt getrennt kann angegeben werden, 
+# ob das Linkziel erzeugt werden soll, wenn es nicht existiert.
+# Mögliche Werte sind "createdir" und "createfile"
+
+HOMEDIR/Downloads:SERVERHOME/Downloads:createdir
+HOMEDIR/tmp:/tmp
+#HOMEDIR/myfile:/SERVERHOME/file-USERNAME:createfile
+```
+
+
