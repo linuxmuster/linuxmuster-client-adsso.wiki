@@ -28,6 +28,20 @@ Die Installation kann per Linbo-Image auf andere Clients ausgerollt werden.
 
 ## Download eines vorbereiteten cloop-Images zum direkten Ausrollen an Clients
 
+Mit dem Befehl linuxmuster-client aus dem Paket linuxmuster-client-servertools wird auf dem Server von linuxmuster.net ein Cloop-Paket heruntergeladen, das eine Image-Datei (cloop-Datei) und weitere dazugehörige Daten enthält.
+
+- ``/usr/sbin/linuxmuster-client list``
+- ``/usr/sbin/linuxmuster-client -p 'Muster!' -l myubuntu1804 -r ubuntu1804 auto`` macht alles automatisch: lädt das Paket ubuntu1804 herunter, entpackt es an die entsprechendenen Stellen in `/srv/linbo` mit gleichlautender Patchklasse in `/srv/linbo/linuxmuster-client/myubuntu1804/common` mit generischem postsync-skript/skripten.
+- Inbetriebnahme:
+  - Client synchronisieren und als `root` ausführen:
+  ```
+# linuxmuster-cloop-turnkey
+```
+  - Reboot
+  - angelegter Nutzer `linuxadmin` hat das selbst angegebene Passwort oder das in `/etc/linuxmuster/client-servertools.conf` auf dem Server konfiguierte.
+  - Root via sudo von linuxadmin aus.
+
+### ältere Beschreibung:
 - [Basis Cloop mit Ubuntu 18.04.1](https://download.linuxmuster.net/client-cloops/v7/ubuntu1804basisClient.tbz), 2.9GB, MD5: 15b2c4ac88b45ac37b35ba445b27e029
 - Inbetriebnahme:
   - Auspacken ins Linbo-Verzeichnis:  
@@ -40,4 +54,3 @@ Die Installation kann per Linbo-Image auf andere Clients ausgerollt werden.
   `# linuxmuster-client-adsso-setup`
   - Reboot.
   - Angelegter User heißt `linuxadmin`, Passwort `Muster!`.
-  - Root via sudo von linuxadmin aus.
