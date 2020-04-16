@@ -1,6 +1,6 @@
 # Benutzung: Installation
 
-## Installation in ein frisch installiertes Ubuntu-System aus dem LMN-Repo 
+## Installation in ein frisch installiertes Ubuntu-System
 
 Das System muss sich innerhalb einer linuxmuster-net 7.x Umgebung befinden, dort als Client aufgenommen sein und Zugriff aufs Internet haben. Eventuell muss dafür die IP-Adresse auf der Firewall in die "NoProxy" Liste aufgenommen werden. 
 
