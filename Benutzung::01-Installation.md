@@ -34,10 +34,11 @@ Mit dem Befehl linuxmuster-client aus dem Paket linuxmuster-client-servertools w
 - ``/usr/sbin/linuxmuster-client -p 'Muster!' -l myubuntu1804 -r ubuntu1804 auto`` macht alles automatisch: lädt das Paket ubuntu1804 herunter, entpackt es an die entsprechendenen Stellen in `/srv/linbo` mit gleichlautender Patchklasse in `/srv/linbo/linuxmuster-client/myubuntu1804/common` mit generischem postsync-skript/skripten.
 - Inbetriebnahme:
   - Client synchronisieren und als `root` ausführen:
-  ```
-# linuxmuster-cloop-turnkey
-```
+    ```
+    # linuxmuster-cloop-turnkey
+    ```
   - Reboot
+  - Image-Erstellung erforderlich, weil Aufnahme in die Domäne
   - angelegter Nutzer `linuxadmin` hat das selbst angegebene Passwort oder das in `/etc/linuxmuster/client-servertools.conf` auf dem Server konfiguierte.
   - Root via sudo von linuxadmin aus.
 
