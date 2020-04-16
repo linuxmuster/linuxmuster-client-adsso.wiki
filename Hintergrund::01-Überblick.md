@@ -12,7 +12,7 @@ Konfigurationsskripte zur Anbindung von Ubuntu-Clients an den linuxmuster.net 7 
 
 **Läuft mit**:
 - Ubuntu 18.04
-  - Dateimanager Nautilus kommt mit serverseitigen Links nicht klar, wenn das Serverhome verwendet wird (s.u.: `force_localhome = no` in `/etc/linuxmuster-client-adsso.conf`)
+  - Dateimanager Nautilus kommt mit serverseitigen Links nicht klar, wenn das Serverhome verwendet wird (s.u.: `force_localhome = no` in `/etc/linuxmuster-client/adsso.conf`)
   - Abhilfe: Stattdessen **Nemo** als Dateimanager verwenden.
 - Kubuntu 18.04
   - Windowmanager _sddm_ inkompatibel (nur bei Serverhome), Workaround:
@@ -31,10 +31,9 @@ Generell sollten alle Ubuntu-Derivate der Versionen 18.04/18.10 unterstützt wer
 - Setup richtet alle Dienste ein, die für Single-Sign-On benötigt werden:
   - samba: `/etc/samba/smb.conf`
   - sssd: `/etc/sssd/sssd.conf`
-  - krb5.user: `/etc/krb5.conf`
+  - krb5.user: `/etc/krb5.conf` und löscht die Datei `/etc/krb5.keytab`
   - keyutils: `/etc/request-key.d/cifs.spnego.conf`
   - pam_mount: `/etc/security/pam_mount.conf.xml`
-  - chrony: `/etc/chrony/chrony.conf`
 - Domänenanmeldung über Kerberosticket:
   - `# kinit global-admin`
   - `# net ads join --no-dns-updates`
