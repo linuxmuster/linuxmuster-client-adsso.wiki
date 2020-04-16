@@ -1,4 +1,4 @@
-- Anpassungsmöglichkeiten in der Konfigurationsdatei `/etc/linuxmuster-client-adsso.conf`:
+- Anpassungsmöglichkeiten in der Konfigurationsdatei `/etc/linuxmuster-client/adsso.conf`:
   - Abschnitt `[client]`
     - `template_user` : Benutzername des Vortlagen benutzers, default "linuxadmin"
     - `template_directory` : Vorlagenverzeichnis für pam_mkhomedir, default "/home/linuxadmin"
